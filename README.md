@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/DR-SHAZAM05">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=a371f7&fontSize=54&height=90&width=700&text=Hey!%20I'm%20Rares" alt="Hey! I'm Rares" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=a371f7&fontSize=54&height=90&width=700&text=Hey!%20I'm%20Rares" alt="I'm Rares" />
   </a>
 </p>
 
